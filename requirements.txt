@@ -1,0 +1,1 @@
+# Dự án chỉ sử dụng thư viện chuẩn của Python (random), không cần gói bên ngoài.
