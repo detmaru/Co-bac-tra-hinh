@@ -4,8 +4,8 @@ Chương trình mô phỏng trò chơi Bingo / xổ số 3 số (0–9) chạy t
 
 ## Thành viên nhóm
 | Ngô Đình Văn  | Phân công và viết code |
-| Trần Tiến Đạt  | [VD: Logic game, kiểm thử] |
-| Đinh Hoàng Phong  | [VD: Báo cáo, slide, đóng gói repo] |
+| Trần Tiến Đạt  | Logic game, kiểm thử |
+| Đinh Hoàng Phong  | Báo cáo, slide, đóng gói repo |
 
 ## Chức năng hiện có
 - **1. Bingo 1 số:** Chọn 1 số từ `0–9`; nếu xuất hiện `>= 1` lần trong 3 số quay được thì nhận `cuoc * 2` (cập nhật `so_du - cuoc + nhan`).
